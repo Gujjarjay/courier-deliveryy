@@ -4,7 +4,7 @@ const User = require('../models/User');
 async function seedAdmin() {
   try {
     const email = process.env.ADMIN_EMAIL || 'admin@gmail.com';
-    const password = process.env.ADMIN_PASSWORD || 'admin@123';
+    const password = process.env.ADMIN_PASSWORD;
 
     let user = await User.findOne({ email });
     if (!user) {

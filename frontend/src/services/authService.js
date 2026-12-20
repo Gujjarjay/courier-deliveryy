@@ -7,7 +7,7 @@
 // PUT    /api/users/me             -> { user }
 // DELETE /api/users/me             -> { success }
 
-const API_BASE = "http://localhost:5000";
+const API_BASE = process.env.NODE_ENV === 'production' ? '' : ("http://localhost:5000");
 
 const jsonHeaders = () => ({
   "Content-Type": "application/json",

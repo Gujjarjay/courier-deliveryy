@@ -43,9 +43,8 @@ const LoginModal = ({ onClose, onSwitchToRegister, onSwitchToForgotPassword }) =
         // Ensure localStorage has the data (backup)
         localStorage.setItem('token', result.token);
         localStorage.setItem('user', JSON.stringify(result.user));
-        
-        console.log('📦 localStorage token:', localStorage.getItem('authToken'));
-        console.log('📦 localStorage user:', localStorage.getItem('currentUser'));
+
+
         
         // Try multiple redirect methods
         console.log('🚀 Attempting redirect to /admin...');

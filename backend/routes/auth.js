@@ -6,7 +6,7 @@ const User = require('../models/User');
 
 const signToken = (user) => {
   const payload = { id: user._id.toString(), email: user.email, displayName: user.displayName, role: user.role };
-  const secret = process.env.JWT_SECRET || 'devsecret';
+  const secret = process.env.JWT_SECRET;
   return jwt.sign(payload, secret, { expiresIn: '7d' });
 };
 
